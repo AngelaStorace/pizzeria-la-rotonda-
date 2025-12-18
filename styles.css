@@ -1,0 +1,336 @@
+body{
+  width: 100%;
+  height: auto;
+  background-color: #fff8dc;
+}
+
+.container{
+  margin-top: 0;
+  background-color: #fff8dc;
+}
+.bg-img1{
+  position: relative;
+  top: 25px;
+  left: 1300px;
+  
+}
+
+.bg-img2{
+  position: relative;
+  top: 0px;
+  left: 500px;
+}
+
+.bg-img3{
+  position: relative;
+  left: 390px;
+}
+
+nav{
+  width: 100%;
+  height:100px;
+  background-color:#fff8dc;
+  display: flex;
+}
+
+.nav-1{
+  width: 50%;
+  height: 200px;
+  background-color: #fff8dc;
+}
+
+.logo{
+  width: 300px;
+  height: auto;
+  position: relative;
+  top: 20px;
+  left: 70px;
+}
+
+.nav-2{
+  width: 50%;
+  height: 200px;
+  background-color: #fff8dc;
+  display: inline-block;
+
+}
+ul{
+  list-style: none;
+  display: flex;
+  justify-content:flex-end;
+  margin: 70px 150px;
+  
+  }
+
+a{
+  text-decoration: none;
+  color:inherit;
+}
+
+li{
+  margin: 15px;
+  font-family: "Kavoon", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 35px;
+  color: rgb(211, 34, 39);
+}
+.sezione-due{
+  width: 100%;
+  height: 350px;
+  background-color: #fff8dc;
+  display: flex;
+}
+
+.pizza-deliziosa{
+  width: 50%;
+  height: 350px;
+  background-color: #fff8dc;
+}
+.immagine-pizza{
+  width: 30%;
+  height: 300px;
+  position: relative;
+  top: 20px;
+  left: 150px;
+  background-color: #fff8dc;
+  display: inline-block;
+  
+}
+
+h1{
+  font-family: "Kavoon", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 66px;
+  color: white;
+  background-color: rgb(211, 34, 39);
+  display: inline;
+  position: relative;
+  top: 30px;
+  left: 60px;
+}
+p{
+  font-size: 35px;
+  font-family: "Forum", serif;
+  font-weight: 400;
+  font-style: normal;
+  color:rgb(211, 34, 39);
+  position: relative;
+  top: 20px;
+  left: 55px;
+}
+
+.foto-pizza{
+  width: 500px;
+  height: 500px;
+  object-fit: cover;
+  position: relative;
+  right: 200px;
+  bottom: 100px;
+ }
+ button{
+   width: 200px;
+   height: 55px;
+   background-color: rgb(211, 34, 39);
+   border-radius: 8px 10px;
+   text-align: center;
+   color:white;
+   border: none;
+  font-family: "Mulish", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-size: 18px;
+  position: relative;
+  bottom: 220px;
+  left: 53px;
+  cursor: pointer;
+ }
+
+.sezione-tre{
+  width: 100%;
+  height: 200px;
+  background-color: rgb(211, 34, 39);
+  display: flex;
+  
+}
+
+.ap-i{
+width: 50%;
+height: 200px;
+background-color: rgb(211, 34, 39);
+}
+.fr-pi{
+  width: 50%;
+  height:200px;
+  background-color: rgb(211, 34, 39);
+  float: left;
+ 
+}
+
+.testo-diverso{
+  color: white;
+  font-family: "Quattrocento Sans", sans-serif;
+  font-weight: 200;
+  font-style:normal;
+  text-align: start;
+}
+
+.sezione-quattro{
+  width: 100%;
+  height: 400px;
+  background-color: #fff8dc;
+  padding: 34px;
+}
+
+.gusto-pizze{
+  font-family: "Kavoon", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 55px;
+  color: rgb(211, 34, 39);
+  text-align: center;
+  margin-bottom: 2px;
+}
+
+.td-due{
+  font-family: "Quattrocento Sans", sans-serif;
+  font-weight: 200;
+  font-style:normal;
+  color: rgb(211, 34, 39);
+  position: relative;
+   margin-top: 2px;
+   margin-left: 520px;
+}
+
+.container-due{
+  width: 100%;
+  height:400px;
+  background-color: #fff8dc;
+  display: flex;
+
+}
+
+.margherita-ricca{
+  width: 500px;
+  height: 100%;
+  background-color: #fff8dc;
+  
+}
+
+.delizia-vegetariana{
+  width: 500px;
+  height:100%;
+  background-color: #fff8dc;
+  float: left;
+}
+
+.celiachia-love{
+  width: 500px;
+  height: 100%;
+  background-color: #fff8dc;
+  float: left;
+}
+
+.uomo, .dv, .cl{
+  width:110px;
+  height: auto;
+  position: relative;
+  left: 190px;
+  top: 25px;
+  
+}
+
+
+.mr, .d-v, .cl{
+  font-family: "Kavoon", serif;
+  font-weight: 200;
+  font-style: normal;
+  font-size: 28px;
+  color: rgb(211, 34, 39);
+  text-align: center;
+ 
+}
+
+.cl{
+  margin-top: 30px;
+}
+
+.descrizione-pizza, .vegetariano, .glutine{
+  font-family: "Quattrocento Sans", sans-serif;
+  font-weight: 200;
+  font-style:normal;
+  color: rgb(211, 34, 39);
+  font-size: 19px;
+  position: relative;
+  top: 2px;
+  bottom: 20px;
+  left: 30px;
+ text-align: center;
+}
+
+.glutine{
+  position: relative;
+  top: 20px;
+}
+
+footer{
+  width: 100%;
+  height: 70px;
+  background-color: rgb(211, 34, 39);
+  display: flex;
+}
+
+.foot{
+  font-family:  "Quattrocento Sans", sans-serif;
+  font-size: 23px;
+  color: white;
+  text-align: right;
+  position: relative;
+  top: 2px;
+  left:17px;
+  
+}
+
+.social-icon-fb{
+  width: 53px;
+  height: auto;
+  filter: brightness(0) invert(1);
+  position: relative;
+  left: 1200px;
+  top: 8px;
+}
+.social-icon-ig{
+  width: 52px;
+  height: auto;
+  filter: brightness(0) invert(1);
+  position: relative;
+  left: 1201px;
+  top: 12px;
+}
+
+.social-icon-wa{
+  width: 43px;
+  height: auto;
+  filter: brightness(0) invert(1);
+  position: relative;
+  top:11px;
+  left: 1203px;
+  margin-left: 9px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
